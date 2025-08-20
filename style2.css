@@ -1,0 +1,117 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.left{
+    margin-left: 20px;
+    margin-top: 30px;
+}
+
+body{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 200;
+}
+
+.colors>p{
+    margin-top: 30px;
+}
+
+.size>p{
+    margin-top: 15px;
+}
+
+.left>p{
+    margin-top: 20px;
+    color: rgb(132, 129, 129);
+}
+
+.price{
+    margin-top: 25px;
+    display: flex;
+    color: red;
+    gap: 3px;
+}
+
+.colors>input{
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px;
+    margin-top: 10px;
+}
+
+.red{
+    background-color: red;
+}
+
+.colors>input:hover{
+    border: 2px solid black;
+}
+
+.blue{
+    background-color: rgb(19, 160, 203);
+}
+
+.purple{
+    background-color: blueviolet;
+}
+
+.green{
+    background-color: rgb(132, 196, 37);
+}
+
+.orange{
+    background-color: rgb(230, 150, 3);
+}
+
+.size>input{
+    background-color: rgb(255, 255, 255);
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+    border: 1px solid rgb(168, 168, 168);
+    margin-top: 10px;
+    font-weight: 550;
+}
+
+.size>input:hover{
+    background-color: rgb(38, 35, 35);
+    color: white;
+}
+
+.add{
+    margin-top: 20px;
+    background-color: red;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    width: 300px;
+    height: 40px;
+}
+
+.add:hover{
+    background-color: rgb(224, 0, 0);
+    margin-top: 18px;
+}
+
+.container{
+    display: flex;
+    border: 1px solid rgb(207, 207, 207);
+    width: 660px;
+    height: 420px;
+    border-radius: 8px;
+    box-shadow: 3px 3px 3px rgb(201, 200, 200);
+    margin-left: 300px;
+    margin-top: 80px;
+    
+}
+
+img{
+    width: 340px;
+    height: 420px;
+    border: 1px solid rgb(210, 210, 210);
+    box-shadow: 2px 2px 2px rgb(197, 196, 196);
+    border-radius: 8px;
+}
